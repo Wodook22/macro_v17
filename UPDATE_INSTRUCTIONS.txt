@@ -1,0 +1,5 @@
+Update instructions:
+1. Upload this folder's contents to your GitHub repository root.
+2. Do not upload .env or .streamlit/secrets.toml.
+3. Commit changes.
+4. Reboot the Streamlit app if auto-deploy does not trigger.
